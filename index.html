@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BRB Agency | Holiday Sale 2026 🎄</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23FF0000%22/><rect x=%225%22 y=%225%22 width=%2290%22 height=%2290%22 fill=%22none%22 stroke=%22%23111111%22 stroke-width=%2210%22/><text x=%2250%22 y=%2275%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2270%22 text-anchor=%22middle%22 fill=%22%23FFFFFF%22>B</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brb: {
+                            yellow: '#FFFF00',
+                            pink: '#FF90E8',
+                            cyan: '#23F0C7',
+                            black: '#111111',
+                            white: '#FFFFFF',
+                            purple: '#A388EE',
+                            red: '#FF3333',
+                            green: '#00CC66'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'hard': '5px 5px 0px 0px #111111',
+                        'hard-lg': '8px 8px 0px 0px #111111',
+                        'hard-xl': '12px 12px 0px 0px #111111',
+                        'hard-reverse': '-5px 5px 0px 0px #111111',
+                    },
+                    animation: {
+                        'marquee': 'marquee 10s linear infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                        'blink': 'blink 1s steps(2, start) infinite',
+                        'swing': 'swing 3s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        blink: {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.5' },
+                        },
+                        swing: {
+                            '0%': { transform: 'rotate(-5deg)' },
+                            '100%': { transform: 'rotate(5deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Christmas Light Rope Container */
+        .light-rope-container {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            height: 80px;
+            /* Depth of the curve */
+            z-index: 40;
+            pointer-events: none;
+            overflow: visible;
+        }
+
+        /* The Wire (SVG) */
+        .light-wire {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            fill: none;
+            stroke: #111;
+            stroke-width: 3;
+        }
+
+        /* Individual Light Bulb */
+        .light {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 2px solid #111;
+            background: #fff;
+            transform: translate(-50%, 0);
+            /* Center on the wire point */
+            animation: swing 3s ease-in-out infinite alternate;
+            z-index: 2;
+        }
+
+        /* Socket for the light (small black box connecting to wire) */
+        .light::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 6px;
+            background: #111;
+        }
+
+        /* Light Animations */
+        .light.red {
+            animation-name: flash-red;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+
+        .light.green {
+            animation-name: flash-green;
+            animation-duration: 2.5s;
+            animation-iteration-count: infinite;
+        }
+
+        .light.yellow {
+            animation-name: flash-yellow;
+            animation-duration: 1.8s;
+            animation-iteration-count: infinite;
+        }
+
+        .light.blue {
+            animation-name: flash-blue;
+            animation-duration: 2.2s;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes flash-red {
+
+            0%,
+            100% {
+                background: #FF3333;
+                box-shadow: 0 0 15px #FF3333;
+            }
+
+            50% {
+                background: #551111;
+                box-shadow: none;
+            }
+        }
+
+        @keyframes flash-green {
+
+            0%,
+            100% {
+                background: #00CC66;
+                box-shadow: 0 0 15px #00CC66;
+            }
+
+            50% {
+                background: #004422;
+                box-shadow: none;
+            }
+        }
+
+        @keyframes flash-yellow {
+
+            0%,
+            100% {
+                background: #FFFF00;
+                box-shadow: 0 0 15px #FFFF00;
+            }
+
+            50% {
+                background: #555500;
+                box-shadow: none;
+            }
+        }
+
+        @keyframes flash-blue {
+
+            0%,
+            100% {
+                background: #23F0C7;
+                box-shadow: 0 0 15px #23F0C7;
+            }
+
+            50% {
+                background: #004433;
+                box-shadow: none;
+            }
+        }
+
+        @keyframes swing {
+            0% {
+                transform: translate(-50%, 0) rotate(-5deg);
+            }
+
+            100% {
+                transform: translate(-50%, 0) rotate(5deg);
+            }
+        }
+
+        /* New Hanging Ornaments */
+        .ornament-string {
+            position: absolute;
+            top: 0;
+            width: 2px;
+            background: #8B4513;
+            /* Twine color */
+            z-index: 35;
+            transform-origin: top center;
+            animation: swing-slow 4s ease-in-out infinite alternate;
+        }
+
+        .ornament {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50%, 100%);
+        }
+
+        @keyframes swing-slow {
+            0% {
+                transform: rotate(-3deg);
+            }
+
+            100% {
+                transform: rotate(3deg);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-white text-brb-black overflow-x-hidden selection:bg-brb-red selection:text-white">
+
+    <!-- Music Toggle Button -->
+    <button id="music-toggle" aria-label="Toggle Christmas music"
+        class="fixed bottom-8 left-4 md:left-8 z-[90] h-14 px-4 bg-brb-yellow border-4 border-brb-black shadow-hard flex items-center gap-3 font-display font-bold text-sm uppercase tracking-wide text-brb-black hover:-translate-y-1 hover:shadow-hard-lg transition-all active:translate-y-0 active:shadow-hard cursor-pointer">
+        <!-- Default Play Icon (Triangle) -->
+        <svg id="music-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+            fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+        <span id="music-label">Xmas Song</span>
+    </button>
+
+    <!-- Snowfall Canvas -->
+    <canvas id="snow-canvas" class="fixed inset-0 pointer-events-none z-[100]"></canvas>
+
+    <!-- Christmas Deal Badge (Wreath Style) -->
+    <div class="fixed bottom-8 right-4 md:right-8 z-[90] animate-bounce">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScJNbyHaZf9DG59UalQzUbstmm0kXreKZwP9aab9AiKmuB1RA/viewform"
+            target="_blank"
+            class="block relative group cursor-pointer hover:rotate-12 transition-transform duration-300">
+            <!-- Wreath Shape (Green jagged circle) -->
+            <div
+                class="w-32 h-32 md:w-40 md:h-40 bg-brb-green border-4 border-brb-black rounded-full flex items-center justify-center shadow-hard-lg relative">
+                <!-- Red Bow -->
+                <div class="absolute -top-4 w-12 h-8 bg-brb-red border-2 border-brb-black transform -rotate-12 z-10">
+                </div>
+                <div class="text-center transform -rotate-6">
+                    <div class="font-display font-black text-4xl text-white text-stroke">20%<span
+                            class="text-xl align-top">*</span></div>
+                    <div
+                        class="font-sans font-bold text-xl text-brb-black bg-white px-2 border-2 border-brb-black mt-1">
+                        OFF</div>
+                    <div
+                        class="font-mono text-[10px] text-white absolute -bottom-6 left-1/2 -translate-x-1/2 w-32 bg-brb-black p-1 border border-white opacity-0 group-hover:opacity-100 transition-opacity">
+                        * terms apply (don't be boring)</div>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 border-b-4 border-brb-black bg-brb-red py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center relative z-50">
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <!-- Logo with Santa Hat -->
+                <div class="relative">
+                    <div class="absolute -top-6 -left-4 text-4xl transform -rotate-12 z-20">🎅</div>
+                    <div
+                        class="w-10 h-10 bg-brb-black text-white flex items-center justify-center font-display font-bold text-xl border-2 border-white shadow-[4px_4px_0px_0px_rgba(0,0,0,0.2)] group-hover:rotate-12 transition-transform">
+                        B
+                    </div>
+                </div>
+                <span class="font-display font-black text-2xl tracking-tighter italic text-white text-shadow-black">BRB
+                    AGENCY</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div
+                class="hidden md:flex gap-8 font-sans font-bold text-lg uppercase tracking-wide items-center text-white">
+                <a href="#services"
+                    class="hover:underline decoration-4 decoration-brb-green underline-offset-4 hover:-rotate-2 transition-transform">Services</a>
+                <a href="#vibe"
+                    class="hover:underline decoration-4 decoration-brb-yellow underline-offset-4 hover:rotate-2 transition-transform">The
+                    Vibe</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScJNbyHaZf9DG59UalQzUbstmm0kXreKZwP9aab9AiKmuB1RA/viewform"
+                    target="_blank"
+                    class="bg-white text-brb-black px-6 py-2 border-2 border-transparent hover:bg-brb-green hover:text-white hover:border-brb-black shadow-hard transition-all hover:-translate-y-1 active:translate-y-0 active:shadow-none">
+                    Let's Talk
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="menu-btn"
+                class="md:hidden p-2 border-2 border-brb-black bg-white shadow-hard active:translate-y-1 active:shadow-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Dynamic Hanging Lights Container -->
+        <div class="light-rope-container" id="light-rope">
+            <!-- SVG Wire path will be injected here by JS -->
+            <svg class="light-wire" id="wire-svg">
+                <path id="wire-path" d="" />
+            </svg>
+            <!-- Light bulbs will be injected here by JS -->
+        </div>
+
+        <!-- Hanging Ornaments (Wooden Toys) -->
+        <!-- Santa Left -->
+        <div class="ornament-string h-32 md:h-48 left-[10%]">
+            <div class="ornament">
+                <svg width="60" height="90" viewBox="0 0 60 90">
+                    <!-- Hat -->
+                    <path d="M15,25 Q30,-5 45,25 L15,25 Z" fill="#FF3333" stroke="black" stroke-width="2" />
+                    <circle cx="45" cy="25" r="5" fill="white" stroke="black" stroke-width="2" />
+                    <!-- Head -->
+                    <circle cx="30" cy="30" r="12" fill="#FFE0BD" stroke="black" stroke-width="2" />
+                    <!-- Beard -->
+                    <path d="M18,35 Q30,55 42,35" fill="white" stroke="black" stroke-width="2" stroke-linecap="round" />
+                    <!-- Eyes -->
+                    <circle cx="26" cy="28" r="1.5" fill="black" />
+                    <circle cx="34" cy="28" r="1.5" fill="black" />
+
+                    <!-- Body -->
+                    <path d="M15,45 L45,45 L50,85 L10,85 Z" fill="#FF3333" stroke="black" stroke-width="2" />
+                    <!-- White Fur Trim -->
+                    <rect x="28" y="45" width="4" height="40" fill="white" stroke="black" stroke-width="1" />
+                    <!-- Belt -->
+                    <rect x="12" y="65" width="36" height="6" fill="black" />
+                    <rect x="25" y="63" width="10" height="10" fill="none" stroke="#FFD700" stroke-width="2" />
+
+                    <!-- Arms -->
+                    <path d="M15,50 C5,55 5,65 10,70" fill="none" stroke="black" stroke-width="2" />
+                    <circle cx="10" cy="70" r="3" fill="#FFE0BD" stroke="black" stroke-width="1" />
+                    <path d="M45,50 C55,55 55,65 50,70" fill="none" stroke="black" stroke-width="2" />
+                    <circle cx="50" cy="70" r="3" fill="#FFE0BD" stroke="black" stroke-width="1" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Red Bauble -->
+        <div class="ornament-string h-24 md:h-36 left-[30%]">
+            <div class="ornament">
+                <svg width="50" height="60" viewBox="0 0 50 60">
+                    <circle cx="25" cy="35" r="20" fill="#FF3333" stroke="black" stroke-width="2" />
+                    <rect x="20" y="10" width="10" height="10" fill="#FFD700" stroke="black" stroke-width="2" />
+                    <circle cx="30" cy="30" r="5" fill="white" fill-opacity="0.3" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Snowman Middle -->
+        <div class="ornament-string h-40 md:h-56 left-[50%]">
+            <div class="ornament">
+                <svg width="60" height="90" viewBox="0 0 60 90">
+                    <!-- Body -->
+                    <rect x="10" y="50" width="40" height="35" fill="white" stroke="black" stroke-width="2" />
+                    <!-- Head -->
+                    <rect x="15" y="20" width="30" height="30" fill="white" stroke="black" stroke-width="2" />
+                    <!-- Hat -->
+                    <rect x="12" y="15" width="36" height="5" fill="#111" />
+                    <rect x="20" y="5" width="20" height="10" fill="#111" />
+                    <!-- Scarf -->
+                    <rect x="12" y="45" width="36" height="8" fill="#00CC66" stroke="black" stroke-width="2" />
+                    <rect x="35" y="50" width="8" height="20" fill="#00CC66" stroke="black" stroke-width="2" />
+                    <!-- Nose -->
+                    <path d="M30 35 L40 38 L30 41 Z" fill="orange" stroke="black" stroke-width="1" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Gold Bauble -->
+        <div class="ornament-string h-28 md:h-40 left-[70%]">
+            <div class="ornament">
+                <svg width="50" height="60" viewBox="0 0 50 60">
+                    <circle cx="25" cy="35" r="20" fill="#FFD700" stroke="black" stroke-width="2" />
+                    <rect x="20" y="10" width="10" height="10" fill="#FF3333" stroke="black" stroke-width="2" />
+                    <path d="M15 35 Q25 45 35 35" fill="none" stroke="#B8860B" stroke-width="2" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Santa Right -->
+        <div class="ornament-string h-36 md:h-52 left-[85%]">
+            <div class="ornament">
+                <svg width="60" height="90" viewBox="0 0 60 90">
+                    <!-- Hat -->
+                    <path d="M15,25 Q30,-5 45,25 L15,25 Z" fill="#FF3333" stroke="black" stroke-width="2" />
+                    <circle cx="45" cy="25" r="5" fill="white" stroke="black" stroke-width="2" />
+                    <!-- Head -->
+                    <circle cx="30" cy="30" r="12" fill="#FFE0BD" stroke="black" stroke-width="2" />
+                    <!-- Beard -->
+                    <path d="M18,35 Q30,55 42,35" fill="white" stroke="black" stroke-width="2" stroke-linecap="round" />
+                    <!-- Eyes -->
+                    <circle cx="26" cy="28" r="1.5" fill="black" />
+                    <circle cx="34" cy="28" r="1.5" fill="black" />
+
+                    <!-- Body -->
+                    <path d="M15,45 L45,45 L50,85 L10,85 Z" fill="#FF3333" stroke="black" stroke-width="2" />
+                    <!-- White Fur Trim -->
+                    <rect x="28" y="45" width="4" height="40" fill="white" stroke="black" stroke-width="1" />
+                    <!-- Belt -->
+                    <rect x="12" y="65" width="36" height="6" fill="black" />
+                    <rect x="25" y="63" width="10" height="10" fill="none" stroke="#FFD700" stroke-width="2" />
+
+                    <!-- Arms -->
+                    <path d="M15,50 C5,55 5,65 10,70" fill="none" stroke="black" stroke-width="2" />
+                    <circle cx="10" cy="70" r="3" fill="#FFE0BD" stroke="black" stroke-width="1" />
+                    <path d="M45,50 C55,55 55,65 50,70" fill="none" stroke="black" stroke-width="2" />
+                    <circle cx="50" cy="70" r="3" fill="#FFE0BD" stroke="black" stroke-width="1" />
+                </svg>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-brb-red z-[60] hidden flex-col items-center justify-center gap-8">
+        <button id="close-menu-btn" class="absolute top-6 right-6 p-2 border-2 border-brb-black bg-white shadow-hard">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+        <a href="#services"
+            class="mobile-link font-display text-5xl font-black text-stroke text-white hover:text-brb-green transition-colors">SERVICES</a>
+        <a href="#vibe"
+            class="mobile-link font-display text-5xl font-black text-stroke text-white hover:text-brb-green transition-colors">THE
+            VIBE</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScJNbyHaZf9DG59UalQzUbstmm0kXreKZwP9aab9AiKmuB1RA/viewform"
+            target="_blank"
+            class="mobile-link font-display text-5xl font-black text-stroke text-white hover:text-brb-green transition-colors">CONTACT</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="pt-40 pb-20 md:pt-56 md:pb-32 relative overflow-hidden bg-white dot-pattern">
+        <!-- Floating Elements -->
+        <div class="absolute top-40 left-10 text-brb-green animate-bounce hidden lg:block transform rotate-12">
+            <!-- Christmas Tree / Abstract Shape -->
+            <svg width="80" height="80" viewBox="0 0 50 50" fill="currentColor" stroke="black" stroke-width="2">
+                <path d="M25 5 L5 45 H45 Z" />
+                <rect x="22" y="45" width="6" height="5" fill="#663300" stroke="black" stroke-width="2" />
+            </svg>
+        </div>
+
+        <!-- Brutalist Snowman -->
+        <div class="absolute bottom-32 right-10 animate-float hidden lg:block">
+            <svg width="100" height="140" viewBox="0 0 100 140">
+                <!-- Bottom Snowball -->
+                <rect x="10" y="70" width="80" height="60" fill="white" stroke="#111" stroke-width="4" />
+                <!-- Middle Snowball -->
+                <rect x="20" y="30" width="60" height="40" fill="white" stroke="#111" stroke-width="4" />
+                <!-- Head -->
+                <rect x="30" y="0" width="40" height="30" fill="white" stroke="#111" stroke-width="4" />
+                <!-- Hat -->
+                <rect x="25" y="-10" width="50" height="10" fill="#111" />
+                <rect x="35" y="-25" width="30" height="15" fill="#111" />
+                <!-- Carrot Nose -->
+                <path d="M50 15 L70 20 L50 25 Z" fill="#FF9900" stroke="#111" stroke-width="2" />
+                <!-- Eyes -->
+                <rect x="40" y="10" width="5" height="5" fill="#111" />
+                <rect x="55" y="10" width="5" height="5" fill="#111" />
+            </svg>
+        </div>
+
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <!-- High Contrast Badge -->
+            <div
+                class="inline-block bg-brb-green border-2 border-brb-black px-4 py-1 font-bold font-sans mb-6 shadow-hard transform -rotate-2 hover:rotate-0 transition-transform cursor-default text-white">
+                🎄 HOLIDAY SZN 2026
+            </div>
+
+            <!-- FIXED TEXT COLORS: Solid Black Main Text for readability -->
+            <h1
+                class="font-display font-black text-6xl md:text-8xl lg:text-9xl leading-[0.9] mb-8 uppercase text-brb-black">
+                Sleigh The <span
+                    class="text-white bg-brb-black px-2 border-2 border-brb-black mx-1 transform rotate-2 inline-block shadow-hard">Algo</span><br />
+                Before The<br />
+                <span class="relative inline-block mt-2 text-brb-black">
+                    Year Ends.
+                    <svg class="absolute -bottom-4 left-0 w-full text-brb-red" height="20" viewBox="0 0 100 20"
+                        fill="none" stroke="currentColor" stroke-width="4">
+                        <path d="M2 10 L10 2 L18 10 L26 2 L34 10 L42 2 L50 10 L58 2 L66 10 L74 2 L82 10 L90 2 L98 10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </span>
+            </h1>
+
+            <p
+                class="font-sans text-xl md:text-2xl max-w-2xl mx-auto mb-12 font-medium border-l-8 border-brb-green pl-6 text-left md:text-center md:border-l-0 md:pl-0 bg-white md:bg-transparent p-4 md:p-0 shadow-hard md:shadow-none border-2 md:border-0 border-brb-black md:border-transparent text-brb-black">
+                Writing. Shooting. Posting. Wrapping Up 2026.<br class="hidden md:block" />
+                Give your Q1 2027 revenue the gift of virality.
+            </p>
+
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScJNbyHaZf9DG59UalQzUbstmm0kXreKZwP9aab9AiKmuB1RA/viewform"
+                    target="_blank"
+                    class="group relative inline-flex items-center justify-center bg-brb-black text-white font-display font-bold text-2xl px-12 py-4 border-4 border-brb-black shadow-hard-lg hover:bg-brb-red hover:text-white transition-all hover:-translate-y-2 hover:shadow-hard-xl">
+                    <span>GET STARTED</span>
+                    <i data-lucide="snowflake" class="ml-3 w-8 h-8 group-hover:spin transition-transform"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="bg-brb-green border-y-4 border-brb-black py-4 overflow-hidden whitespace-nowrap relative">
+        <!-- Candy Cane Stripes CSS -->
+        <div
+            class="absolute inset-0 opacity-20 bg-[repeating-linear-gradient(45deg,#fff,#fff_20px,transparent_20px,transparent_40px)]">
+        </div>
+        <div
+            class="inline-block animate-marquee font-display font-bold text-3xl text-brb-black tracking-wider relative z-10">
+            MERRY CHRISTMAS • HAPPY NEW YEAR • SHIP FAST • BREAK THINGS • 2026 WRAPPED • HO HO HACKING • SCALE 100X •
+            MERRY CHRISTMAS • HAPPY NEW YEAR • SHIP FAST • BREAK THINGS • 2026 WRAPPED • HO HO HACKING •
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white doodle-pattern relative">
+        <div class="container mx-auto px-4">
+            <div class="flex items-end gap-4 mb-16">
+                <h2
+                    class="font-display font-black text-6xl md:text-7xl uppercase relative inline-block bg-white border-4 border-brb-black px-6 py-2 shadow-hard transform -rotate-1 text-brb-black">
+                    Our Gifts 🎁
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 px-2">
+                <!-- Card 1 -->
+                <div
+                    class="relative group border-4 border-brb-black p-6 shadow-hard transition-all duration-300 hover:shadow-hard-lg hover:scale-110 hover:-translate-y-2 bg-brb-yellow -rotate-1 hover:rotate-3 z-0 hover:z-20">
+                    <div
+                        class="absolute -top-6 -right-6 bg-white border-4 border-brb-black p-3 rounded-full shadow-hard-sm z-10">
+                        <i data-lucide="pen-tool" class="w-8 h-8 text-brb-black"></i>
+                    </div>
+                    <h3
+                        class="font-display font-bold text-3xl mb-4 uppercase tracking-tighter text-brb-black leading-none">
+                        Killer Copy</h3>
+                    <p
+                        class="font-sans font-medium text-lg leading-tight border-t-4 border-brb-black pt-4 text-brb-black">
+                        Scripts that hook like Santa on a chimney. Twitter threads that convert.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="relative group border-4 border-brb-black p-6 shadow-hard transition-all duration-300 hover:shadow-hard-lg hover:scale-110 hover:-translate-y-2 bg-brb-cyan rotate-2 hover:-rotate-3 z-0 hover:z-20">
+                    <div
+                        class="absolute -top-6 -right-6 bg-white border-4 border-brb-black p-3 rounded-full shadow-hard-sm z-10">
+                        <i data-lucide="video" class="w-8 h-8 text-brb-black"></i>
+                    </div>
+                    <h3
+                        class="font-display font-bold text-3xl mb-4 uppercase tracking-tighter text-brb-black leading-none">
+                        Production</h3>
+                    <p
+                        class="font-sans font-medium text-lg leading-tight border-t-4 border-brb-black pt-4 text-brb-black">
+                        4K shoots, rapid editing. We edit faster than elves build toys.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="relative group border-4 border-brb-black p-6 shadow-hard transition-all duration-300 hover:shadow-hard-lg hover:scale-110 hover:-translate-y-2 bg-brb-pink -rotate-2 hover:rotate-3 z-0 hover:z-20">
+                    <div
+                        class="absolute -top-6 -right-6 bg-white border-4 border-brb-black p-3 rounded-full shadow-hard-sm z-10">
+                        <i data-lucide="share-2" class="w-8 h-8 text-brb-black"></i>
+                    </div>
+                    <h3
+                        class="font-display font-bold text-3xl mb-4 uppercase tracking-tighter text-brb-black leading-none">
+                        Distribution</h3>
+                    <p
+                        class="font-sans font-medium text-lg leading-tight border-t-4 border-brb-black pt-4 text-brb-black">
+                        We check the list twice. Posting schedules, community management, and growth hacks.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div
+                    class="relative group border-4 border-brb-black p-6 shadow-hard transition-all duration-300 hover:shadow-hard-lg hover:scale-110 hover:-translate-y-2 bg-brb-purple rotate-1 hover:-rotate-3 z-0 hover:z-20">
+                    <div
+                        class="absolute -top-6 -right-6 bg-white border-4 border-brb-black p-3 rounded-full shadow-hard-sm z-10">
+                        <i data-lucide="code" class="w-8 h-8 text-brb-black"></i>
+                    </div>
+                    <h3
+                        class="font-display font-bold text-3xl mb-4 uppercase tracking-tighter text-brb-black leading-none">
+                        Dev & Tech</h3>
+                    <p
+                        class="font-sans font-medium text-lg leading-tight border-t-4 border-brb-black pt-4 text-brb-black">
+                        Need a landing page? A custom tool? We ship clean code for the new year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vibe Section -->
+    <section id="vibe" class="py-20 bg-brb-black text-white border-t-4 border-brb-black relative overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-1/2">
+                    <h2 class="font-display font-black text-5xl md:text-7xl mb-6 leading-tight">
+                        BUILT FOR THE <span
+                            class="text-brb-red underline decoration-wavy decoration-4 underline-offset-8">100x</span>
+                        GENERATION
+                    </h2>
+                    <p class="font-sans text-xl mb-8 text-gray-300">
+                        Traditional agencies are on the naughty list. They have meetings about meetings.
+                        We ship. We iterate. We win.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 font-bold text-lg">
+                            <div
+                                class="bg-brb-green text-brb-black p-1 border-2 border-white shadow-[4px_4px_0px_0px_#ffffff]">
+                                <i data-lucide="zap" class="w-5 h-5"></i>
+                            </div>
+                            Zero fluff, all output.
+                        </div>
+                        <div class="flex items-center gap-4 font-bold text-lg">
+                            <div
+                                class="bg-brb-green text-brb-black p-1 border-2 border-white shadow-[4px_4px_0px_0px_#ffffff]">
+                                <i data-lucide="cpu" class="w-5 h-5"></i>
+                            </div>
+                            AI-integrated workflows.
+                        </div>
+                        <div class="flex items-center gap-4 font-bold text-lg">
+                            <div
+                                class="bg-brb-green text-brb-black p-1 border-2 border-white shadow-[4px_4px_0px_0px_#ffffff]">
+                                <i data-lucide="smile" class="w-5 h-5"></i>
+                            </div>
+                            Meme-literate creative direction.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Graph Graphic -->
+                <div class="w-full md:w-1/2 relative">
+                    <div
+                        class="bg-white p-8 border-4 border-brb-green shadow-[12px_12px_0px_0px_#00CC66] text-brb-black transform rotate-2 hover:-rotate-1 transition-transform duration-300">
+                        <div class="flex justify-between items-end h-64 gap-4 pb-4 border-b-4 border-brb-black">
+                            <div class="w-full bg-brb-red border-2 border-brb-black relative hover:bg-brb-green transition-colors"
+                                style="height: 40%"></div>
+                            <div class="w-full bg-brb-red border-2 border-brb-black relative hover:bg-brb-green transition-colors"
+                                style="height: 65%"></div>
+                            <div class="w-full bg-brb-red border-2 border-brb-black relative hover:bg-brb-green transition-colors"
+                                style="height: 50%"></div>
+                            <div class="w-full bg-brb-red border-2 border-brb-black relative hover:bg-brb-green transition-colors"
+                                style="height: 85%"></div>
+                            <div class="w-full bg-brb-red border-2 border-brb-black relative hover:bg-brb-green transition-colors"
+                                style="height: 70%"></div>
+                            <div class="w-full bg-brb-red border-2 border-brb-black relative hover:bg-brb-green transition-colors"
+                                style="height: 95%">
+                                <div
+                                    class="absolute -top-10 left-1/2 -translate-x-1/2 font-bold font-mono text-sm bg-brb-black text-white px-2 py-1 transform -rotate-6">
+                                    STONKS
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center font-display font-bold text-2xl mt-4 uppercase">
+                            Your Views (Up Only)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-32 bg-brb-red border-t-4 border-brb-black relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20"
+            style="background-image: url('https://www.transparenttextures.com/patterns/diagmonds-light.png');"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="font-display font-black text-6xl md:text-8xl mb-8 text-white drop-shadow-lg uppercase">
+                Ready to Unbox?
+            </h2>
+            <p class="font-sans text-2xl font-bold mb-12 max-w-2xl mx-auto text-white">
+                Stop overthinking. Start posting. Fill out the form and let's build something insane for 2027.
+            </p>
+
+            <div
+                class="bg-white border-4 border-brb-black p-8 max-w-md mx-auto shadow-hard-xl rotate-1 hover:rotate-0 transition-transform">
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-center gap-3 border-b-2 border-gray-200 pb-4 mb-2">
+                        <div class="w-3 h-3 rounded-full bg-red-500 border border-black"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500 border border-black"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500 border border-black"></div>
+                        <span class="ml-auto font-mono text-xs text-gray-500">wishlist.exe</span>
+                    </div>
+                    <p class="text-left font-sans text-lg mb-4">
+                        Tell us about your project. We usually reply within 24 hours.
+                    </p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScJNbyHaZf9DG59UalQzUbstmm0kXreKZwP9aab9AiKmuB1RA/viewform"
+                        target="_blank"
+                        class="flex items-center justify-center gap-2 bg-brb-green text-white border-4 border-brb-black font-bold text-xl py-4 shadow-hard hover:bg-brb-yellow hover:text-brb-black hover:shadow-hard-reverse hover:translate-y-1 transition-all active:shadow-none active:translate-y-1">
+                        <i data-lucide="gift" class="w-6 h-6"></i>
+                        CLAIM OFFER
+                    </a>
+                    <div class="text-xs font-mono text-gray-500 mt-2 flex items-center justify-center gap-1">
+                        <i data-lucide="mouse-pointer-2" class="w-3 h-3"></i>
+                        <span>Powered by Google Forms</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brb-black text-white py-12 border-t-4 border-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="font-display font-bold text-3xl tracking-tighter italic">
+                BRB.
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-6 font-mono text-sm">
+                <span>© <span id="year"></span> BRB Agency. Happy Holidays!</span>
+                <span class="hidden md:inline text-gray-600">|</span>
+                <span>Made with ☕, ⛄ and 0% React</span>
+            </div>
+            <div class="flex gap-4">
+                <div class="w-8 h-8 bg-brb-red border-2 border-white rounded-full hover:scale-110 transition-transform">
+                </div>
+                <div
+                    class="w-8 h-8 bg-brb-green border-2 border-white rounded-full hover:scale-110 transition-transform">
+                </div>
+                <div
+                    class="w-8 h-8 bg-brb-yellow border-2 border-white rounded-full hover:scale-110 transition-transform">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Set Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.remove('py-4', 'bg-brb-red');
+                navbar.classList.add('py-2', 'bg-white');
+            } else {
+                navbar.classList.add('py-4', 'bg-brb-red');
+                navbar.classList.remove('py-2', 'bg-white');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+        closeMenuBtn.addEventListener('click', toggleMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        // ============================================
+        // --- CHRISTMAS SONG ENGINE (WEB AUDIO API) ---
+        // ============================================
+        const musicBtn = document.getElementById('music-toggle');
+        const musicIcon = document.getElementById('music-icon');
+        const musicLabel = document.getElementById('music-label');
+
+        const NOTE_FREQ = {
+            C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.00, A4: 440.00, B4: 493.88,
+            C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99, A5: 880.00,
+            C3: 130.81, F3: 174.61, G3: 196.00
+        };
+
+        // Jingle Bells chorus + We Wish You a Merry Christmas medley: [melodyNote, bassNote, beats]
+        const XMAS_MELODY = [
+            // Jingle Bells
+            ['E5', 'C3', 1], ['E5', null, 1], ['E5', 'C3', 2],
+            ['E5', 'C3', 1], ['E5', null, 1], ['E5', 'C3', 2],
+            ['E5', 'C3', 1], ['G5', null, 1], ['C5', 'G3', 1.5], ['D5', null, 0.5],
+            ['E5', 'C3', 4],
+            ['F5', 'F3', 1], ['F5', null, 1], ['F5', 'F3', 1.5], ['F5', null, 0.5],
+            ['F5', 'C3', 1], ['E5', null, 1], ['E5', 'C3', 1], ['E5', null, 0.5], ['E5', null, 0.5],
+            ['E5', 'G3', 1], ['D5', null, 1], ['D5', 'G3', 1], ['E5', null, 1],
+            ['D5', 'G3', 2], ['G5', null, 2],
+            ['E5', 'C3', 1], ['E5', null, 1], ['E5', 'C3', 2],
+            ['E5', 'C3', 1], ['E5', null, 1], ['E5', 'C3', 2],
+            ['E5', 'C3', 1], ['G5', null, 1], ['C5', 'G3', 1.5], ['D5', null, 0.5],
+            ['E5', 'C3', 4],
+            ['F5', 'F3', 1], ['F5', null, 1], ['F5', 'F3', 1.5], ['F5', null, 0.5],
+            ['F5', 'C3', 1], ['E5', null, 1], ['E5', 'C3', 1], ['E5', null, 0.5], ['E5', null, 0.5],
+            ['G5', 'G3', 1], ['G5', null, 1], ['F5', 'G3', 1], ['D5', null, 1],
+            ['C5', 'C3', 4],
+            // We Wish You a Merry Christmas
+            ['G4', 'C3', 1], ['C5', 'C3', 1], ['C5', null, 0.5], ['D5', null, 0.5], ['C5', null, 0.5], ['B4', null, 0.5],
+            ['A4', 'F3', 1], ['A4', null, 1], ['A4', null, 1],
+            ['D5', 'G3', 1], ['D5', null, 0.5], ['E5', null, 0.5], ['D5', null, 0.5], ['C5', null, 0.5],
+            ['B4', 'G3', 1], ['G4', null, 1], ['G4', null, 1],
+            ['E5', 'C3', 1], ['E5', null, 0.5], ['F5', null, 0.5], ['E5', null, 0.5], ['D5', null, 0.5],
+            ['C5', 'F3', 1], ['A4', null, 1], ['G4', null, 0.5], ['G4', null, 0.5],
+            ['A4', 'G3', 1], ['D5', null, 1], ['B4', null, 1],
+            ['C5', 'C3', 3]
+        ];
+
+        const BEAT_MS = 280;
+        let audioCtx = null;
+        let isPlaying = false;
+        let stepIndex = 0;
+        let schedulerTimer = null;
+
+        function playBellNote(freq, durationSec) {
+            if (!audioCtx || !freq) return;
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const harmonic = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now);
+
+            harmonic.type = 'sine';
+            harmonic.frequency.setValueAtTime(freq * 2, now);
+
+            const harmGain = audioCtx.createGain();
+            harmGain.gain.setValueAtTime(0.15, now);
+
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.exponentialRampToValueAtTime(0.18, now + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + Math.max(durationSec, 0.15));
+
+            osc.connect(gain);
+            harmonic.connect(harmGain);
+            harmGain.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(now);
+            harmonic.start(now);
+            osc.stop(now + durationSec + 0.05);
+            harmonic.stop(now + durationSec + 0.05);
+        }
+
+        function playBassNote(freq, durationSec) {
+            if (!audioCtx || !freq) return;
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.exponentialRampToValueAtTime(0.12, now + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + Math.max(durationSec, 0.25));
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(now);
+            osc.stop(now + durationSec + 0.05);
+        }
+
+        function scheduleNextNote() {
+            if (!isPlaying) return;
+            const [melody, bass, beats] = XMAS_MELODY[stepIndex];
+            const durationSec = (beats * BEAT_MS) / 1000;
+
+            if (melody) playBellNote(NOTE_FREQ[melody], durationSec * 1.15);
+            if (bass) playBassNote(NOTE_FREQ[bass], durationSec * 1.8);
+
+            stepIndex = (stepIndex + 1) % XMAS_MELODY.length;
+            schedulerTimer = setTimeout(scheduleNextNote, beats * BEAT_MS);
+        }
+
+        function updateMusicUI(playing) {
+            if (playing) {
+                musicIcon.innerHTML = '<rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect>';
+                musicLabel.textContent = 'Playing 🎄';
+                musicBtn.classList.remove('bg-brb-yellow', 'text-brb-black');
+                musicBtn.classList.add('bg-brb-green', 'text-white');
+            } else {
+                musicIcon.innerHTML = '<polygon points="5 3 19 12 5 21 5 3"></polygon>';
+                musicLabel.textContent = 'Xmas Song';
+                musicBtn.classList.add('bg-brb-yellow', 'text-brb-black');
+                musicBtn.classList.remove('bg-brb-green', 'text-white');
+            }
+        }
+
+        async function startMusic() {
+            if (isPlaying) return;
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!AudioCtx) return;
+            if (!audioCtx) audioCtx = new AudioCtx();
+            if (audioCtx.state === 'suspended') {
+                await audioCtx.resume();
+            }
+            isPlaying = true;
+            updateMusicUI(true);
+            scheduleNextNote();
+        }
+
+        function stopMusic() {
+            isPlaying = false;
+            if (schedulerTimer) {
+                clearTimeout(schedulerTimer);
+                schedulerTimer = null;
+            }
+            updateMusicUI(false);
+        }
+
+        async function toggleMusic(e) {
+            if (e) e.stopPropagation();
+            if (isPlaying) {
+                stopMusic();
+            } else {
+                await startMusic();
+            }
+            document.body.removeEventListener('click', playOnFirstInteraction);
+            document.body.removeEventListener('keydown', playOnFirstInteraction);
+        }
+
+        musicBtn.addEventListener('click', toggleMusic);
+
+        // Start Christmas song on first user interaction anywhere on the page
+        const playOnFirstInteraction = async () => {
+            await startMusic();
+            document.body.removeEventListener('click', playOnFirstInteraction);
+            document.body.removeEventListener('keydown', playOnFirstInteraction);
+        };
+
+        document.body.addEventListener('click', playOnFirstInteraction);
+        document.body.addEventListener('keydown', playOnFirstInteraction);
+
+
+        /* --- CHRISTMAS LIGHTS LOGIC --- */
+        const lightContainer = document.getElementById('light-rope');
+        const wirePath = document.getElementById('wire-path');
+        const colors = ['red', 'green', 'yellow', 'blue'];
+        const LIGHT_COUNT = 30; // Number of lights
+
+        function updateLights() {
+            const width = window.innerWidth;
+            const height = 60; // depth of curve
+
+            // 1. Draw the SVG Wire (Quadratic Bezier)
+            // Start (0,0) -> Control Point (width/2, height*2) -> End (width, 0)
+            const d = `M 0 0 Q ${width / 2} ${height * 2} ${width} 0`;
+            wirePath.setAttribute('d', d);
+
+            // 2. Position Lights along the curve
+            const existingLights = document.querySelectorAll('.light');
+            existingLights.forEach(el => el.remove());
+
+            for (let i = 1; i < LIGHT_COUNT; i++) {
+                const percent = i / LIGHT_COUNT;
+                const x = width * percent;
+
+                // Calculate Y on the Quadratic Bezier curve
+                const t = percent;
+                const y = 4 * t * (1 - t) * height;
+
+                const light = document.createElement('div');
+                light.classList.add('light', colors[i % colors.length]);
+                light.style.left = `${x}px`;
+                light.style.top = `${y}px`;
+
+                // Add staggered animation delay so they don't all blink at once
+                light.style.animationDelay = `-${Math.random() * 2}s`;
+
+                lightContainer.appendChild(light);
+            }
+        }
+
+        window.addEventListener('resize', updateLights);
+        updateLights(); // Init
+
+        /* --- SNOWFALL ANIMATION --- */
+        const canvas = document.getElementById('snow-canvas');
+        const ctx = canvas.getContext('2d');
+        let width, height;
+        let snowflakes = [];
+
+        function resizeSnow() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        }
+
+        class Snowflake {
+            constructor() {
+                this.reset(true);
+            }
+
+            reset(initial = false) {
+                this.x = Math.random() * width;
+                this.y = initial ? Math.random() * height : -10;
+                this.size = Math.random() * 4 + 2; // Size 2 to 6
+                this.speed = Math.random() * 1.5 + 0.5;
+                this.color = '#FFFFFF';
+                this.angle = Math.random() * Math.PI * 2; // Starting sway angle
+                this.swaySpeed = Math.random() * 0.02 + 0.01; // How fast it sways
+                this.swayRange = Math.random() * 2; // How wide it sways
+            }
+
+            update() {
+                this.y += this.speed;
+                this.angle += this.swaySpeed;
+                this.x += Math.sin(this.angle) * this.swayRange;
+
+                if (this.y > height) {
+                    this.reset();
+                }
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.fill();
+
+                // Brutalist outline
+                ctx.strokeStyle = '#111';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+            }
+        }
+
+        function initSnow() {
+            resizeSnow();
+            snowflakes = [];
+            const particleCount = window.innerWidth < 768 ? 40 : 80;
+            for (let i = 0; i < particleCount; i++) {
+                snowflakes.push(new Snowflake());
+            }
+        }
+
+        function animateSnow() {
+            ctx.clearRect(0, 0, width, height);
+            snowflakes.forEach(flake => {
+                flake.update();
+                flake.draw();
+            });
+            requestAnimationFrame(animateSnow);
+        }
+
+        window.addEventListener('resize', () => {
+            resizeSnow();
+            initSnow(); // Reset snow on resize to prevent gaps
+        });
+        initSnow();
+        animateSnow();
+    </script>
+</body>
+
+</html>
